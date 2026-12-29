@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        var s = localStorage.getItem('color-scheme');
+        if (s === 'light' || s === 'dark') {
+          document.querySelector('meta[name="color-scheme"]').content = s;
+        }
+      } catch (e) {}
+    </script>
+    <meta
+      name="description"
+      content="mh-systems — Creative Technologist, Simulation & Graphics Engineer. Sistemas físicos en GPU, instrumentos científicos y mundos en tiempo real."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="mh-systems" />
+    <meta property="og:title" content="mh-systems — Observatorio de Instrumentos Vivos" />
+    <meta
+      property="og:description"
+      content="Ingeniería gráfica en GPU, simulación física desde primeros principios, ciencia de datos astronómica real y motores nativos."
+    />
+    <meta property="og:image" content="https://mh-systems-lab.github.io/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="mh-systems — Observatorio de Instrumentos Vivos en estética Papel Baritado con campo óptico interferométrico" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="mh-systems — Observatorio de Instrumentos Vivos" />
+    <meta
+      name="twitter:description"
+      content="Sistemas físicos en GPU, instrumentos científicos y mundos en tiempo real."
+    />
+    <meta name="twitter:image" content="https://mh-systems-lab.github.io/og-image.png" />
+    <title>mh-systems — Observatorio de Instrumentos Vivos</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  </head>
+  <body>
+    <!-- Real Mechanical 9-Blade Camera Iris Entrance Shutter (Canvas2D) -->
+    <div class="optical-shutter" id="optical-shutter" aria-hidden="true"></div>
+
+    <!-- Shared hidden SVG container for localized viscous meniscus displacement maps -->
+    <svg class="sr-only" aria-hidden="true" width="0" height="0" focusable="false">
+      <defs id="surface-tension-defs"></defs>
+    </svg>
+
+    <div id="app"></div>
+
+    <!-- Native Top-Layer Monograph Dossier Dialog -->
+    <dialog
+      id="monograph-dialog"
+      class="monograph-dialog"
+      closedby="any"
+      aria-labelledby="monograph-title"
+    >
+      <div class="monograph-dialog__inner" id="monograph-content"></div>
+    </dialog>
+
+    <!-- Desktop Archive Floating Darkroom Inspection Frame -->
+    <aside class="archive-float-preview" id="archive-float-preview" aria-hidden="true">
+      <div class="archive-float-preview__chrome">
+        <span class="mono-tag" id="archive-float-code">A-01</span>
+        <span class="mono-tag" id="archive-float-cat">SIM</span>
+      </div>
+      <div class="archive-float-preview__stage" id="archive-float-stage"></div>
+    </aside>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

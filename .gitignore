@@ -1,0 +1,20 @@
+# Dependencies & Build Output
+node_modules/
+dist/
+
+# Internal Production & Capture Assets (never publish raw sources or planning notes)
+raw_captures/
+scripts/
+INVENTARIO_Y_PLAN.md
+MEJORAS_AWWWARDS.md
+
+# Temporary QA / Capture Work Directories
+_verify_qa/
+_tmp*/
+
+# Local Environment & OS Artifacts
+.env
+.env.*
+*.local
+.DS_Store
+Thumbs.db
